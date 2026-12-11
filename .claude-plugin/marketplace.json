@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-content-companion-regulated",
+  "description": "LinkedIn Content Companion (Regulated) from Bahn Haus",
+  "owner": {
+    "name": "Bahn Haus"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-content-companion-regulated",
+      "source": "./",
+      "description": "Editing help, voice profile and Idea Bank interviews for LinkedIn posts that go through Compliance review."
+    }
+  ]
+}
