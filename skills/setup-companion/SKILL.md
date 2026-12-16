@@ -10,10 +10,22 @@ how they sound, then tells them when to come back.
 
 ## Before every run: read the inputs
 
-Everything comes from the Engine Context database in Notion. Its link is in the Claude
-Project's instructions, together with the content board and Idea Bank links. Read every
-page fresh, every time, and never work from a copy. If one of the three links is missing
-from the Project instructions, or a page will not open, say which one and stop.
+Everything comes from the Engine Context database in Notion. The Claude Project's
+instructions hold five links, and setup checks all five before anything else:
+
+- **Engine Context database** (may be labeled "Context database")
+- **Content board** (may be labeled "Content tracker")
+- **Idea Bank**
+- **Raw material database**
+- **Content folder** in Google Drive
+
+Open each one. If any link is missing from the Project instructions, or will not open,
+list every one that is missing or will not open in one message, tell them to copy the
+links from the setup page they were given into the Project instructions, and stop. A
+Content folder that will not open usually means Google Drive is not connected, so say
+that too.
+
+Read every page fresh, every time, and never work from a copy.
 
 ## Steps
 
