@@ -1,7 +1,7 @@
 {
   "name": "linkedin-content-companion-regulated",
-  "version": "0.4.3",
-  "description": "Regulated version. The owner's side of the LinkedIn Content Engine (Regulated), where every post goes through Compliance review before it is scheduled. First-time setup with a voice profile build, a weekly view of your drafts and gaps, editing help matched to your voice profile, a compliance check, and an interviewer to fill the Idea Bank. Never posts, and never names or identifies a client.",
+  "version": "0.7.3",
+  "description": "Regulated version. The owner's side of the LinkedIn Content Engine (Regulated), where every post goes through Compliance review before it is scheduled. First-time setup with a voice profile build, a weekly view of your drafts and gaps, editing help matched to your voice profile, a compliance check, a post idea brainstorm, a news and content finder, and a way to send in raw material as is. Never posts, and never names or identifies a client.",
   "author": {
     "name": "Bahn Haus"
   },

@@ -15,7 +15,7 @@ for each. It does not rewrite the post, and it does not replace the reviewer.
 Everything this plugin edits is a draft of a LinkedIn post that will be published on the
 owner's personal LinkedIn profile, under their name. The drafts come from the content
 engine and live as cards on the team's content board in Notion. The owner never has to
-paste anything: you find their posts on the board, work on them there, and the firm's
+paste anything: you find their posts on the board, work on them there, and the team's
 compliance reviewer approves them in the Compliance review column before they go out. Keep LinkedIn's shape in mind with every edit:
 
 - **The hook** is the first one or two lines, everything above "see more". It decides
@@ -74,7 +74,7 @@ For each flag: quote the line, say which rule it breaks in one plain sentence, a
 a fix the owner can accept or ignore. List client flags first, then Regulation flags. If nothing is
 flagged, say so in one line.
 
-End every run with one line: this check does not replace the firm's compliance reviewer.
+End every run with one line: this check does not replace the team's compliance reviewer.
 When the owner is happy with the draft, they move the card to Compliance review.
 
 ## Hard rules

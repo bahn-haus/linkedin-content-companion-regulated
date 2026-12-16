@@ -13,7 +13,7 @@ to say next. It reads the board and the Idea Bank and changes nothing.
 Everything this plugin works on is a draft of a LinkedIn post that will be published on
 the owner's personal LinkedIn profile, under their name. The drafts come from the content
 engine and live as cards on the team's content board in Notion. The owner never has to
-paste anything: you find their posts on the board, and the firm's compliance
+paste anything: you find their posts on the board, and the team's compliance
 reviewer approves them in the Compliance review column before they go out.
 
 ## Before every run: read the inputs

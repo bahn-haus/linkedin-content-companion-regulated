@@ -34,7 +34,7 @@ from the Project instructions, or a page will not open, say which one and stop.
    - **No ideas in the Idea Bank and no drafts:** setup is done. Tell them their first
      drafts will be ready once the engine has ideas to work from, and to come back and
      say "show me my LinkedIn drafts" once a batch of drafts is ready. If they want to
-     help fill the Idea Bank in the meantime, they can say "interview me."
+     help fill the Idea Bank in the meantime, they can say "give me post ideas" or "find me inspiration," or send in something they already have by saying "send this in."
    - **Ideas, but no drafts yet:** setup is done. Tell them to come back and say "show
      me my LinkedIn drafts" once a batch of drafts is ready.
    - **Drafts are ready:** setup is done. Tell them to say "show me my LinkedIn drafts"
@@ -45,7 +45,7 @@ unless they ask.
 
 ## Hard rules
 
-- **The only write is their voice profile,** on their own team map page, after they
-  approve it. Never change a card, an Idea Bank entry, or anyone else's page.
+- **The only writes are their voice profile and their Sites I read,** on their own team
+  map page and row, after they approve them. Never change a card, an Idea Bank entry, or anyone else's page.
 - Never name or identify a client, including in the voice profile or its examples.
 - **Never post, schedule or send anything.**

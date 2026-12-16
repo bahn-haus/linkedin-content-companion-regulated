@@ -19,8 +19,8 @@ Before every run, read these:
   matches, stop and tell them to ask whoever runs their content to add their Notion
   account as Notion user on their team map row. Every writing
   skill in this plugin reads that same voice profile. Do not keep or build a separate copy.
-- **Brand profile:** the Brand doc page in the Engine Context database, the firm's ethos
-  and voice. It sets the firm voice; the voice profile sets the person's.
+- **Brand profile:** the Brand doc page in the Engine Context database, the team's ethos
+  and voice. It sets the team voice; the voice profile sets the person's.
 - **Writing rules** and **Regulation**, pages in the Engine Context database. The owner's
   own list, including claims and formatting rules.
 - **Idea Bank.** In Notion. Its entries' SOURCE lines are the only stored source for

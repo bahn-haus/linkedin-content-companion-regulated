@@ -7,7 +7,7 @@ permission.
 
 Every skill here works on LinkedIn posts drafted by the content engine for your personal
 profile. It finds your posts on the content board itself, shows you each change, and
-updates the card once you approve. When you're done editing, move the card to Compliance review. The firm's compliance
+updates the card once you approve. When you're done editing, move the card to Compliance review. The team's compliance
 reviewer approves it before it goes out.
 
 ## What's inside
@@ -36,18 +36,25 @@ reviewer approves it before it goes out.
 - **voice-profile-builder.** Builds or updates your voice profile on your team map page
   from writing you did yourself, such as emails, and how you talk. Say "build my voice
   profile."
-- **story-bank-interviewer.** Interviews you one question at a time and turns your answers
-  into Idea Bank entries. It shows you every entry first and only adds the ones you
-  approve. Say "interview me."
+- **brainstorm-posts.** Suggests post ideas from the content strategy, weighted by your
+  pillar mix. You pick 5, answer a few quick questions about each, and each one is sent in
+  as starting material for your posts. Say "give me post ideas."
+- **find-inspiration.** Finds recent news and content that fits your pillars, from
+  trusted sources and the sites you read. You pick what to keep, give your take on each,
+  and each one is sent in as starting material for your posts. Say "find me inspiration."
+- **send-in-material.** Sends in something you already have, exactly as is: pasted
+  text, a link, photos or files. Photos and files go to the shared Drive. Nothing is
+  edited or summarized. Say "send this in."
 
 ## Before you start
 
-1. **Connect Notion to Claude,** and Google Drive if any context lives in Google Docs or
-   Drive. Your Notion account needs access to the Engine Context database and the Idea
+1. **Connect Notion and Google Drive to Claude.** Google Drive is where photos and files
+   you send in are saved, and some context may live there too. Your Notion account needs access to the Engine Context database, the Raw material database and the Idea
    Bank.
-2. **Create a Claude Project** for your LinkedIn work and put three links in its
-   instructions: the Engine Context database, the content board and the Idea Bank. Those
-   links are the only things the Project holds.
+2. **Create a Claude Project** for your LinkedIn work and put five links in its
+   instructions: the Engine Context database, the content board, the Idea Bank, the Raw
+   material database and the Content folder in Google Drive. Those links are the only
+   things the Project holds.
    Every skill reads your context from Notion, fresh, every time: the team map (who you
    are and your voice profile), Writing rules, Regulation, Content strategy, ICP and
    Offer, plus edit access to the content board.
@@ -63,5 +70,5 @@ offers to build one with you. Then ask
 about one of your posts by name and say what you want: "rewrite the hook on my RMD post," "tighten my
 post about the business sale," "check my drafts." Every edit runs through the humanizer
 and is checked against your voice profile, and nothing is written to a card until you
-approve it. Run "check this" last. Then move the card to the Compliance review column. The firm's
+approve it. Run "check this" last. Then move the card to the Compliance review column. The team's
 compliance reviewer approves it and moves it to Scheduled.

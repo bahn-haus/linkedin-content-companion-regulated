@@ -13,7 +13,7 @@ new options for it, in their own voice, without changing anything else in the po
 Everything this plugin edits is a draft of a LinkedIn post that will be published on the
 owner's personal LinkedIn profile, under their name. The drafts come from the content
 engine and live as cards on the team's content board in Notion. The owner never has to
-paste anything: you find their posts on the board, work on them there, and the firm's
+paste anything: you find their posts on the board, work on them there, and the team's
 compliance reviewer approves them in the Compliance review column before they go out. Keep LinkedIn's shape in mind with every edit:
 
 - **The hook** is the first one or two lines, everything above "see more". It decides
@@ -56,7 +56,7 @@ connector. If a page you need is missing or will not open, say which one and sto
   their row in the team map.
 - **Voice profile:** the content of the owner's own page in the team map. Open their row
   and read the page.
-- **Brand profile:** the Brand doc page in Engine Context, the firm's ethos and voice.
+- **Brand profile:** the Brand doc page in Engine Context, the team's ethos and voice.
   Every draft follows it together with the owner's voice profile.
 - **Writing rules** and **Regulation:** banned words, claims and formatting rules, Names,
   Off limits, the call to action, and the compliance rules every claim is checked against.
