@@ -1,6 +1,6 @@
 ---
 name: find-inspiration
-description: "Finds recent news and content worth reacting to, from trusted sources and the sites the owner already reads, weighted by their pillar mix. Shows 5 at a time, gets the owner's take on each one they keep, and sends each to the Raw material database as starting material for the content engine. Use when the owner says find me inspiration, what's in the news, find me something to read, find me articles, or anything worth posting about this week. Not for suggesting post ideas (that is brainstorm-posts), and not for sending in something they already have (that is send-in-material)."
+description: "Finds recent news and content worth reacting to, from trusted sources and the sites the owner already reads, weighted by their pillar mix. Shows 5 at a time, gets the owner's take on each one they keep, and sends each to the Raw material database as starting material for the content engine. Use when the owner says find me inspiration, what's in the news, find me something to read, find me articles, or anything worth posting about this week. If the request could mean either news or suggested ideas, such as find me ideas, this skill asks which they want before doing anything else. Not for suggesting post ideas (that is brainstorm-posts), and not for sending in something they already have (that is send-in-material)."
 ---
 
 # Find Inspiration
@@ -19,6 +19,18 @@ one in as starting material for the content engine.
 
 **Not this skill:** coming up with post ideas from scratch: that is brainstorm-posts.
 Sending in an article or notes they already have: that is send-in-material.
+
+## First: check what they asked for
+
+Before reading or searching anything, look at what they said. If it clearly asks for news,
+articles or something to read, go on. If it could mean either news or suggested ideas,
+such as "find me ideas", "give me ideas" or "help me with content", ask exactly this and
+wait for the answer:
+
+"Do you want content and news to react to, or would you like me to suggest some ideas?"
+
+If they want ideas suggested, hand over to the brainstorm-posts skill and stop here. Do
+not read, search or show anything before they answer.
 
 ## Before every run: read the inputs
 
@@ -68,11 +80,17 @@ saying so, and you update it the same way.
 If web search is not available, say in one line that web search needs to be turned on in
 Claude's settings for this to work, and stop.
 
-1. **Topics:** take the clusters under each pillar in the content strategy. Search more
-   for pillars with a higher weight on the owner's row. Pillars at 0% are left out.
-2. **Where:** the sites on Idea Sources plus the owner's Sites I read. Any kind of content
+1. **Topics:** take the clusters under each pillar in the content strategy. Pillars at 0%
+   are left out.
+2. **How many per pillar:** every batch of 5 is split by the owner's pillar weights.
+   Multiply each weight by 5 and give each pillar the whole number part; give the
+   remaining slots, one at a time, to the pillars with the largest remainders. Search
+   until each pillar has its count. If a pillar truly has nothing fresh that passes the
+   filters, give its slot to the pillar with the next largest weight, never to a lighter
+   one.
+3. **Where:** the sites on Idea Sources plus the owner's Sites I read. Any kind of content
    counts: news, guides, research, newsletters, blog posts.
-3. **Priority:** new rules and law changes, upcoming deadlines, and changes that affect
+4. **Priority:** new rules and law changes, upcoming deadlines, and changes that affect
    the area named on the "Area:" line of Idea Sources' Local section, if it has one.
 
 ## Step 3. Filter
@@ -111,9 +129,24 @@ Show 5 as a numbered list. For each one:
 - Source
 - Original publish date
 - Link
+- A brief summary: one sentence, in your own words, of what the piece reports. Facts
+  only: no quotes, no opinion, no angle and no suggested post.
 
-If they ask for more, show 5 more in the same conversation, with the same checks, and
-none repeated.
+Show nothing else for each item. Never add an angle, a take, a hook or a post idea to the
+list.
+
+**Every item is a real published piece** with a source, a date and a link: news or
+content that passed Step 3. Never fill a slot with a post idea, a story prompt or a topic
+taken from the ICP, the content strategy or anywhere else. If you cannot find enough
+pieces, show fewer and say so in one line. Never mention the ICP page or quote it to the
+owner.
+
+After the list, ask which ones they want to keep and react to. Never ask whether to add
+anything to the Idea Bank.
+
+If they ask for more, show 5 more in the same conversation, with the same checks, none
+repeated, and split by the same pillar weights as the first batch (Step 2). Asking for more
+never shifts the list toward lighter pillars.
 
 **A page you cannot read** (paywall, or the site blocks automated readers) can still be
 shown if its headline, source and date are visible elsewhere. Mark it: "I think you'd find
@@ -132,7 +165,7 @@ Take the ones they keep one at a time, in the order they picked them.
 
 - **If they have already stated a position that fits,** in one of their Idea Bank entries
   or earlier in this conversation, suggest a take built only from that position. Say where
-  it came from ("You said in your Idea Bank that..."), and ask whether they agree or want
+  it came from in plain words ("You said before that...", or "Earlier you said..."), and ask whether they agree or want
   to change anything. Never write a take from anything else.
 - **Otherwise,** ask: "What's your take on this? If it reminds you of a specific client or
   real-life situation, write about that. Identifying details never make it into content."
@@ -155,7 +188,7 @@ from another skill" section. Do not write the row yourself. Give it:
   paste the article:
 
 ```text
-My take
+Comments
 [their take, word for word]
 
 Article text
@@ -190,6 +223,17 @@ from the owner or from the system.
 - **Their words, not yours.** Every take is the owner's own words, or a suggestion built
   only from a position they already stated and that they confirmed. Never invent a take,
   an example or an opinion.
+- **No takes or angles you made up.** Never offer a take, angle, hook or post idea unless
+  it ties to something the owner already said, in their Idea Bank or earlier in this
+  conversation, and only at Step 5.
+- **Ask first when the request is unclear.** No reading, searching or showing until they
+  have said whether they want news or suggested ideas.
+- **Never mention the Idea Bank to the owner.** Read it, but never name it in anything you
+  say. What they keep is "sent in", nothing more.
+- **Exactly 5 per batch,** never more.
+- **News and content only.** Every item is a real published piece with a link. Never
+  suggest post ideas or stories here: that is brainstorm-posts.
+- **Pillar weights for every batch,** including "5 more."
 - **Only show what you checked.** Every piece shown has a publish date you confirmed and
   clears the Skip list, ICP and Regulation.
 - **Never name or identify a client, a prospect or their family.**

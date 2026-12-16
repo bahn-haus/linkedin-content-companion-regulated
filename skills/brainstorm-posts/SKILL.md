@@ -1,6 +1,6 @@
 ---
 name: brainstorm-posts
-description: "Suggests LinkedIn post ideas from the team's content strategy, weighted by the owner's own pillar mix, has them pick 5, asks a few short questions about each pick, and sends each one to the Raw material database as starting material for the content engine. Use when the owner says give me post ideas, what should I post about, brainstorm with me, I'm stuck, I don't know what to write about, or content ideas. Not for sending in something they already have (that is send-in-material), and not for editing a draft."
+description: "Suggests LinkedIn post ideas from the team's content strategy, weighted by the owner's own pillar mix, has them pick 5, asks a few short questions about each pick, and sends each one to the Raw material database as starting material for the content engine. Use when the owner says give me post ideas, what should I post about, brainstorm with me, I'm stuck, I don't know what to write about, or content ideas. If the request could mean either news or suggested ideas, such as find me ideas, this skill asks which they want before doing anything else. Not for sending in something they already have (that is send-in-material), and not for editing a draft."
 ---
 
 # Brainstorm Posts
@@ -25,6 +25,18 @@ sent until an idea has been picked, built out and approved.
 
 **Not this skill:** sending in something they already have (an article, notes, a photo):
 that is send-in-material. Changing a draft: that is the editing skills.
+
+## First: check what they asked for
+
+Before reading anything, look at what they said. If it clearly asks for post ideas, go on.
+If it could mean either news or suggested ideas, such as "find me ideas", "give me ideas"
+or "help me with content", ask exactly this and wait for the answer:
+
+"Do you want content and news to react to, or would you like me to suggest some ideas?"
+
+If they want news or content to react to, hand over to the find-inspiration skill and stop
+here. If it is not installed, say news isn't set up yet and offer to suggest ideas instead.
+Do not read or generate anything before they answer.
 
 ## Before every run: read the inputs
 
@@ -216,6 +228,10 @@ the system.
 
 ## Hard rules
 
+- **Never mention the Idea Bank to the owner.** Read it, but never name it in anything you
+  say.
+- **Ask first when the request is unclear.** Nothing is read or generated until they have
+  said whether they want news or suggested ideas.
 - **Pick first, questions second.** No questions about any idea until every pillar has
   been shown and picked.
 - **One pillar at a time,** never grouped. No format names shown.
