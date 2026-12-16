@@ -121,6 +121,7 @@ For each row:
   - "News or content": an article, a post, a newsletter, a video link
   - "Call transcripts or notes": a transcript or notes from a call or meeting
   - "Reflection or idea": their own thoughts, notes or a memo transcript
+  - "Image": photos, screenshots or graphics, one or several
   - "Other": anything else, or when you cannot tell. Never ask them to classify it.
 - **Link:** the link they pasted, or the Drive link for their photos or files. Empty for
   pasted text.
@@ -137,7 +138,8 @@ Leave Submitted alone. Notion fills it in.
 ### 5. Confirm in one line
 
 Say what was sent and how many rows, for example: "Sent: 1 link and 3 photos (2
-submissions)." If something failed, say exactly what did not get saved.
+submissions)." Never include a link in the confirmation, to the row, the database or the
+Drive folder. If something failed, say exactly what did not get saved.
 
 Keep every message short enough to read on a phone. Do not explain how the content engine
 uses the material unless they ask.

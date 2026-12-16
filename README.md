@@ -29,6 +29,8 @@ reviewer approves it before it goes out.
   breaks the Regulation page, before you move the card to Compliance review. Say "check this."
 - **make-it-mine.** Works a moment, opinion or phrase of yours into a draft. Say "make it
   sound like me."
+- **fill-in-the-gaps.** Finds what a thin draft is missing, such as a real moment or a
+  number, asks you only about those, and works your answers in. Say "fill in the gaps."
 
 - **linkedin-humanizer.** Removes AI tells. Every editing skill runs it on its result
   before handing it back, and you can run it yourself ("humanize this," "audit this

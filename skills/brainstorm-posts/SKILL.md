@@ -60,9 +60,12 @@ open, say which one and stop.
 - **Regulation and Writing rules** (Engine Context): every idea has to clear both.
 - **Idea Sources** (Engine Context): read its "Format adjustments" section and apply it to
   every idea.
-- **Idea Bank:** the owner's entries (Author is them), all of them, including Used Ideas
-  and Done. Used for the duplicate check and for breaking ties.
-- **Raw material:** where finished ideas are sent, through the send-in-material skill.
+- **Idea Bank:** every entry from the whole team, including Used Ideas and Done. Used for
+  the duplicate check. The owner's own entries (Author is them) are also used for
+  breaking ties.
+- **Raw material:** every team member's rows from brainstorm-posts submitted in the last
+  60 days (their body starts with "Origin: brainstorm-posts"). Used for the duplicate
+  check. Finished ideas are sent here through the send-in-material skill.
 
 ## Step 1. Generate (silently)
 
@@ -94,9 +97,11 @@ Do this before saying anything beyond the opening line. Do not show the working.
      performance claim, a recommendation of a specific product, service or provider, or a client
      testimonial.
    - It never names or points to a client, a prospect or their family.
-   - **Duplicate check:** compare it with every one of the owner's Idea Bank entries. If an
-     entry already covers the same topic from the same angle, replace the idea with a new
-     one. A new angle on a familiar topic is fine.
+   - **Duplicate check, across the whole team:** compare it with every Idea Bank entry,
+     from anyone on the team, and with every brainstorm-posts row in Raw material from the
+     last 60 days, from anyone on the team. If one already covers the same topic from the
+     same angle, replace the idea with a new one. A new angle on a familiar topic is fine.
+     Never tell the owner that an idea overlapped, or whose it overlapped with.
 7. **Work out how many to pick from each pillar,** so the total is exactly 5:
    - Multiply each pillar's weight by 5. Each pillar gets the whole number part.
    - Give the remaining picks, one at a time, to the pillars with the largest remainders.
@@ -142,9 +147,8 @@ Then take the picks one at a time, in the order they were picked. For each one, 
 idea, then ask these one at a time:
 
 1. "What's your take on this?"
-2. "When did this last come up with a client, or when have you seen this in real life?
+2. "When did this last come up with a client, or when have you seen this in work or real life?
    Describe them however's easiest. Identifying details never make it into content."
-3. "What should someone reading this do differently tomorrow?"
 
 **Skip any question an earlier answer already covers.** If their take already includes a
 real example, do not ask for one. Never ask a question twice.
@@ -159,11 +163,8 @@ deeper on it?"
 
 - **Looks good:** send it (Step 5), then move to the next pick.
 - **Changes:** make their changes, show it again, and ask again.
-- **Go deeper:** ask whichever of these are not already covered, one at a time:
-  1. "Walk me through it."
-  2. "Do you have any concrete number to point to in this story?"
-  3. "What did you get wrong at the time?"
-  4. "Who disagrees with your take?"
+- **Go deeper:** ask the questions in `../../references/deeper-questions.md`, following
+  its rules: one at a time, only the ones not already covered.
 
   Then show the spine again and ask "Does this look good to log?"
 
@@ -176,11 +177,8 @@ Each answer goes on one line, in the owner's own words:
 | Line | Holds | Comes from |
 |---|---|---|
 | **Take** | their position | "What's your take on this?" |
-| **Moment** | the real example: what happened, when, to whom | the client or real-life question, and "Walk me through it" |
-| **Number** | one figure and what it measures | the number question |
-| **Correction** | what they believed before and what changed it | "What did you get wrong at the time?" |
-| **Opposition** | who disagrees | "Who disagrees with your take?" |
-| **Ask** | what the reader should do differently | "What should someone reading this do differently tomorrow?" |
+| **Moment** | the real example: what happened, when, to whom | the client or real-life question, and the deeper questions |
+| **Number**, **Correction**, **Opposition**, **Ask** | see `../../references/deeper-questions.md` | the deeper questions |
 
 Never fill a line yourself. A line they did not cover stays empty.
 

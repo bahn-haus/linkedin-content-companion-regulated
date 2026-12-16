@@ -59,6 +59,7 @@ not open, say which one and stop.
    - "This sounds stiff" to make it sound like you talking
    - "Fix the close" for three new endings
    - "Make this sound more like me" to add your own moment or opinion
+   - "Fill in the gaps on [post]" to add real material where a draft is thin
    - "Check this" to check for client details and compliance before review
 
 Keep the whole reply short enough to read on a phone. Do not explain how the system works

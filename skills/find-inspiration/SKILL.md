@@ -56,7 +56,7 @@ open, say which one and stop.
   they have already used.
 - **Raw material:** the owner's own rows (team email is theirs). Used to skip anything
   they have already responded to, including the same story from another outlet, and to
-  count what is still waiting at Status New.
+  count their rows at Status New if they ask how many they have.
 
 Do not read Writing rules. Nothing in this skill writes a post.
 
@@ -198,15 +198,15 @@ Article text
 If the save fails, say exactly which piece did not get saved. Never say something was
 saved unless it was.
 
-## Step 7. When to stop
+## Step 7. How many they have
 
-The target is 5 pieces waiting for the content engine. Count the owner's Raw material
-rows at Status New, including the ones logged in this conversation.
+Do not track a target, show a count, or tell them when to stop. They can keep going as
+long as they like.
 
-- Do not show a running count.
-- When the count reaches 5, say once: "That's 5, which is enough for the next week or so
-  of posts. You can stop here if you like." If they want to keep going, keep going.
-- If they stop before 5, say nothing about the target.
+Only if they ask how many they have, count their own rows in Raw material at Status New,
+including any logged in this conversation, and tell them the number. If it is under 5,
+add: "You could stand to send some more in." Say nothing else about how much they have
+sent in, and make no other judgement about it.
 
 Keep every message short enough to read on a phone. Do not explain how the content engine
 works unless they ask.
